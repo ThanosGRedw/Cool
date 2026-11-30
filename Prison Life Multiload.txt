@@ -29,9 +29,9 @@ local SettingsTab = Window:Tab({
 -- ==================== MAIN TAB BUTTONS ====================
 
 MainTab:Button({
-    Title = "Precision Hub",
+    Title = "Precision Hub V2",
     Callback = function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/ThanosGRedw/Cool/refs/heads/main/Precision%20Hub.txt"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ThanosGRedw/Cool/refs/heads/main/Precision%20Hub%20V2.txt"))()
         WindUI:Notify({
             Title = "Executed",
             Content = "Precision Hub executed successfully.",
