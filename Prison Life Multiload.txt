@@ -55,12 +55,12 @@ MainTab:Button({
 })
 
 MainTab:Button({
-    Title = "MOK",
+    Title = "M.O.K.",
     Callback = function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/ThanosGRedw/Cool/refs/heads/main/MOK%20Kick.txt"))()
         WindUI:Notify({
             Title = "Executed",
-            Content = "MOK executed successfully.",
+            Content = "M.O.K. executed successfully.",
             Duration = 3,
             Icon = "check"
         })
