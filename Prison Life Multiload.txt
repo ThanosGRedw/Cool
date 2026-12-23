@@ -47,7 +47,7 @@ MainTab:Button({
         loadstring(game:HttpGet("loadstring(game:HttpGet("https://pleasedonotlarp.cc/163"))()"))()
         WindUI:Notify({
             Title = "Executed",
-            Content = "KX Admin executed successfully.",
+            Content = "Ray Admin executed successfully.",
             Duration = 3,
             Icon = "check"
         })
