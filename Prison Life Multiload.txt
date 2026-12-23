@@ -44,7 +44,7 @@ MainTab:Button({
 MainTab:Button({
     Title = "Ray Admin",
     Callback = function()
-        loadstring(game:HttpGet(""https://pleasedonotlarp.cc/163"))()
+        loadstring(game:HttpGet("https://pleasedonotlarp.cc/163"))()
         WindUI:Notify({
             Title = "Executed",
             Content = "Ray Admin executed successfully.",
