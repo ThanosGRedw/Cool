@@ -42,9 +42,9 @@ MainTab:Button({
 })
 
 MainTab:Button({
-    Title = "KX Admin",
+    Title = "Ray Admin",
     Callback = function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/Keraunius/213sadd23/refs/heads/main/kxadm.lua"))()
+        loadstring(game:HttpGet("loadstring(game:HttpGet("https://pleasedonotlarp.cc/163"))()"))()
         WindUI:Notify({
             Title = "Executed",
             Content = "KX Admin executed successfully.",
