@@ -1,6 +1,3 @@
--- Lynd Deobfuscator & Dumper | https://discord.gg/SRvRc2XF6s
--- processed in 23406ms
-
 local v6 = {
 }
 v6.__index = v6
