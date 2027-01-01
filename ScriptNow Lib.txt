@@ -1,6 +1,6 @@
 --!nocheck
 -- ScriptNow UI v1 - a small, dependency-free UI library for Roblox executors.
--- Load: local SN = loadstring(game:HttpGet("https://scriptnow.net/ui/v1.luau"))()
+-- Load: local SN = loadstring(game:HttpGet("https://raw.githubusercontent.com/ThanosGRedw/Cool/refs/heads/main/ScriptNow%20Lib.txt"))()
 -- Look (since 1.1): a see-through dark window with a sidebar, a
 -- search box, a profile card, red-lit rows for toggles that are on, and
 -- green switches. Its own look uses no images besides the player's avatar
